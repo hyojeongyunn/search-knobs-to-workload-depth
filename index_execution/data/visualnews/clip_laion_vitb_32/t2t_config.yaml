@@ -1,0 +1,12 @@
+name: visualnews/clip_laion_vitb_32
+dim: 512
+data: data/text.fbin
+queries: dev/text.fbin
+
+learn_name: t2t
+learn_queries: data/text.fbin
+learn_neighbor: data/t2t_nns.ibin
+
+K_at_p45: 36
+K_at_p70: 407
+K_at_p95: 33277

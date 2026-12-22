@@ -1,0 +1,13 @@
+name: wit/clip_laion_vitb_32
+dim: 512
+data: data/image.fbin
+queries: dev/text.fbin
+
+learn_name: t2i
+learn_queries: data/text.fbin
+learn_neighbor: data/t2i_nns.ibin
+fused_data: data/t2i_fused_data_k15.fbin
+
+K_at_p45: 1032
+K_at_p60: 4193
+K_at_p70: 17054

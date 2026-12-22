@@ -1,0 +1,233 @@
+i2t:
+  knn_recall:
+    diskann:
+      R: 32
+      L_build: 128
+      alpha: 1.2
+    ood_diskann:
+      R: 32
+      L_build: 64
+      alpha: 1.2
+    faiss_ivf:
+      nlist: 2048
+    faiss_ivfpqfs:
+      nlist: 512
+      m: 256
+      nbits: 4
+      bbs: 32
+    faiss_ivfsq:
+      nlist: 2048
+      qtype: 8bit
+    hnsw:
+      M: 4
+      ef_construction: 32
+    roargraph:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 32
+    cdmg:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 8
+    scann:
+      num_leaves: 512
+      num_leaves_to_search: 32
+    lorann:
+      n_clusters: 512
+      global_dim: 128
+      rank: 32
+      train_size: 5
+    symphonyqg:
+      R: 32
+      L_build: 128
+      num_iter: 3
+    rabitq:
+      nlist: 1024
+      total_bits: 7
+    saq:
+      K: 1024
+      avg_bits: 8
+    vsag_hgraph:
+      max_degree: 8
+      ef_construction: 16
+      alpha: 1
+    hnsw_rabitq:
+      nlist: 4096
+      m: 4
+      ef_construction: 8
+      total_bits: 1
+  
+  label_recall:
+    diskann:
+      R: 64
+      L_build: 512
+      alpha: 1.05
+    ood_diskann:
+      R: 32
+      L_build: 64
+      alpha: 1.1
+    faiss_ivf: 
+      nlist: 4096
+    faiss_ivfpqfs:
+      nlist: 512
+      m: 256
+      nbits: 4
+      bbs: 32
+    faiss_ivfsq:
+      nlist: 1024
+      qtype: 8bit
+    hnsw:
+      M: 4
+      ef_construction: 32
+    roargraph:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 32
+    cdmg:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 8
+    scann:
+      num_leaves: 512
+      num_leaves_to_search: 32
+    lorann:
+      n_clusters: 512
+      global_dim: 128
+      rank: 32
+      train_size: 5
+    symphonyqg:
+      R: 64
+      L_build: 128
+      num_iter: 3
+    rabitq:
+      nlist: 512
+      total_bits: 1
+    saq:
+      K: 1024
+      avg_bits: 4
+    vsag_hgraph:
+      max_degree: 8
+      ef_construction: 16
+      alpha: 1
+    hnsw_rabitq:
+      nlist: 4096
+      m: 4
+      ef_construction: 8
+      total_bits: 1
+
+t2i:
+  knn_recall:
+    diskann:
+      R: 32
+      L_build: 128
+      alpha: 1.2
+    ood_diskann:
+      R: 128
+      L_build: 512
+      alpha: 1.1
+    faiss_ivf:
+      nlist: 512
+    faiss_ivfpqfs:
+      nlist: 256
+      m: 256
+      nbits: 4
+      bbs: 32
+    faiss_ivfsq:
+      nlist: 512
+      qtype: 8bit
+    hnsw:
+      M: 4
+      ef_construction: 32
+    roargraph:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 32
+    cdmg:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 32
+    scann:
+      num_leaves: 256
+      num_leaves_to_search: 16
+    lorann:
+      n_clusters: 1024
+      global_dim: 128
+      rank: 32
+      train_size: 5
+    symphonyqg:
+      R: 32
+      L_build: 256
+      num_iter: 3
+    rabitq:
+      nlist: 512
+      total_bits: 1
+    saq:
+      K: 256
+      avg_bits: 4
+    vsag_hgraph:
+      max_degree: 8
+      ef_construction: 32
+      alpha: 1
+    hnsw_rabitq:
+      nlist: 4096
+      m: 4
+      ef_construction: 32
+      total_bits: 7
+
+  label_recall:
+    diskann:
+      R: 64
+      L_build: 128
+      alpha: 1.05
+    ood_diskann:
+      R: 32
+      L_build: 128
+      alpha: 1.1
+    faiss_ivf:
+      nlist: 512
+    faiss_ivfpqfs:
+      nlist: 256
+      m: 256
+      nbits: 4
+      bbs: 32
+    faiss_ivfsq:
+      nlist: 512
+      qtype: 8bit
+    hnsw:
+      M: 8
+      ef_construction: 32
+    roargraph:
+      M_sq: 100
+      M_pjbp: 128
+      L_pjpq: 256
+    cdmg:
+      M_sq: 100
+      M_pjbp: 4
+      L_pjpq: 32
+    scann:
+      num_leaves: 256
+      num_leaves_to_search: 16
+    lorann:
+      n_clusters: 256
+      global_dim: 128
+      rank: 32
+      train_size: 5
+    symphonyqg:
+      R: 64
+      L_build: 128
+      num_iter: 3
+    rabitq:
+      nlist: 512
+      total_bits: 1
+    saq:
+      K: 256
+      avg_bits: 4
+    vsag_hgraph:
+      max_degree: 8
+      ef_construction: 16
+      alpha: 1
+    hnsw_rabitq:
+      nlist: 4096
+      m: 4
+      ef_construction: 8
+      total_bits: 1

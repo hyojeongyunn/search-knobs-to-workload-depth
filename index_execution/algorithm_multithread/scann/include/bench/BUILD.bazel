@@ -1,0 +1,24 @@
+
+package(default_visibility = ["//visibility:public"])
+
+cc_binary(
+    name = "main",
+    srcs = ["scann.cc"],
+    copts = [
+        "-fopenmp",
+    ],
+    # Dynamically linked against clang's libomp, so run the binary inside the experiment-bazel container.
+    linkopts = [
+        "-fopenmp",
+    ],
+    deps = [
+        "//scann/base:single_machine_factory_options",
+        "//scann/data_format:datapoint",
+        "//scann/partitioning:partitioner_cc_proto",
+        "//scann/scann_ops/cc:scann",
+        "//scann/trees/kmeans_tree:kmeans_tree_cc_proto",
+        "//scann/utils:types",
+        "//scann/utils/intrinsics:flags",
+        "@com_google_absl//absl/types:span",
+    ],
+)

@@ -1,0 +1,34 @@
+version: '3.5'
+
+services:
+  bazel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: experiment-bazel
+    image: experiment-bazel:v1.0
+
+    tty: true
+    stdin_open: true
+
+    cap_add:
+      - SYS_PTRACE
+
+    security_opt:
+      - seccomp=unconfined
+
+    shm_size: "100g"
+
+    volumes:
+      # repository root -> /work (paths are relative to this compose file)
+      - ../..:/work
+      - experiment-bazel-cache:/root/.cache/bazel
+
+    working_dir: /work
+
+    environment:
+      - CC=clang-19
+      - CXX=clang++-19
+
+volumes:
+  experiment-bazel-cache:

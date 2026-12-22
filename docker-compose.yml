@@ -1,0 +1,29 @@
+version: '3.5'
+
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: experiment
+    image: experiment:v1.0
+
+    tty: true
+    stdin_open: true
+
+    cap_add:
+      - SYS_PTRACE
+    
+    security_opt:
+      - seccomp=unconfined
+
+    shm_size: "100g"
+
+    volumes:
+      - .:/work
+    
+    working_dir: /work
+
+    environment:
+      - MKLROOT=/usr/lib/x86_64-linux-gnu
+      - LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
